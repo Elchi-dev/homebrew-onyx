@@ -16,10 +16,10 @@ class Onyx < Formula
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/Elchi-dev/onyx/releases/download/v0.1.2/onyx-linux-arm64"
-      sha256 "PASTE_SHA256_OF_LINUX_ARM64_HERE"
+      sha256 "4ad0c89efb1b98f19cbed458ab54a794399057322f5eeff5a17eb40c45ecb3a6"
     else
       url "https://github.com/Elchi-dev/onyx/releases/download/v0.1.2/onyx-linux-amd64"
-      sha256 "PASTE_SHA256_OF_LINUX_AMD64_HERE"
+      sha256 "826816a8032013fde845a92a9cd111a6b79a346eadc3f2ac7938989aed75b3ce"
     end
   end
 
